@@ -1,2 +1,1 @@
-# GITCLONE1
-Repositório referente ao comando GITCLONE
+projeto sistema automação
